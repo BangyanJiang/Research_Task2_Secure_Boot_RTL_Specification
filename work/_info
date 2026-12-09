@@ -1,0 +1,130 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dE:/sinon/UBC/Research/2/Task2/RTL_Specification/RTL
+vascon_verify
+Z1 DXx6 sv_std 3 std 0 22 AD7iAPLo6nTIKk<N0eo=D3
+Z2 !s110 1796695120
+!i10b 1
+!s100 KhZ_zoe<F4ZG]afMRCGhe1
+I8]`KCf11OReIGOBL^@7h;1
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+!s105 ascon_verify_sv_unit
+S1
+R0
+w1796694183
+8ascon_verify.sv
+Fascon_verify.sv
+L0 1
+Z4 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z5 !s108 1796695120.000000
+Z6 !s107 tb_ascon_verify.sv|ascon_verify.sv|
+Z7 !s90 -reportprogress|300|-sv|-timescale=1ns/1ps|ascon_verify.sv|tb_ascon_verify.sv|
+!i113 1
+Z8 o-sv -timescale=1ns/1ps
+Z9 tCvgOpt 0
+vspi_flash_model
+R1
+Z10 !s110 1796704900
+!i10b 1
+!s100 9A?zLNLh=[hXa872f9dRi2
+I9LhiRJnjB@0hU[aZi0C;C0
+R3
+!s105 spi_flash_model_sv_unit
+S1
+R0
+w1796692618
+8spi_flash_model.sv
+Fspi_flash_model.sv
+L0 1
+R4
+r1
+!s85 0
+31
+Z11 !s108 1796704900.000000
+Z12 !s107 tb_spi_system.sv|spi_flash_model.sv|spi_master.sv|
+Z13 !s90 -reportprogress|300|-sv|-timescale=1ns/1ps|spi_master.sv|spi_flash_model.sv|tb_spi_system.sv|
+!i113 1
+R8
+R9
+vspi_master
+R1
+R10
+!i10b 1
+!s100 HenZ2Ql4T<<T]OHFcmPgF2
+I0zZofc9KXWYhQH:6i3=:`3
+R3
+!s105 spi_master_sv_unit
+S1
+R0
+w1796692640
+8spi_master.sv
+Fspi_master.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 1
+R8
+R9
+vtb_ascon_verify
+R1
+R2
+!i10b 1
+!s100 IE@FHLWG_d5bW_Qbk:]aD3
+IzZke1]K@`SWBk6?E2DPSF3
+R3
+!s105 tb_ascon_verify_sv_unit
+S1
+R0
+w1796695033
+8tb_ascon_verify.sv
+Ftb_ascon_verify.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+R9
+vtb_spi_system
+R1
+R10
+!i10b 1
+!s100 Ga31X?g3jVC9bzLOO1[WW2
+IRh4V8kjPV:fPg[4kWI^]F2
+R3
+!s105 tb_spi_system_sv_unit
+S1
+R0
+w1796703636
+8tb_spi_system.sv
+Ftb_spi_system.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 1
+R8
+R9
