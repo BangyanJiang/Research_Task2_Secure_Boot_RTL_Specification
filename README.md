@@ -1,0 +1,1 @@
+# Research_Task2_-Secure_Boot_RTL_Specification
